@@ -1,4 +1,4 @@
-# # Hi there 👋, I'm Kaustubh Kulkarni
+# Hi there 👋, I'm Kaustubh Kulkarni
 
 <div align="center">
 
